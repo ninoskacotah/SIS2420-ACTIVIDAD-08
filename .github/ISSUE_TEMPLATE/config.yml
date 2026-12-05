@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Solicitar una tarea existente
+    url: https://github.com/ninoskacotah/SIS2420-ACTIVIDAD-08/issues
+    about: Durante la Actividad 8, selecciona y solicita uno de los Issues existentes.
+
