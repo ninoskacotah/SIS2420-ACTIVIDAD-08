@@ -30,7 +30,13 @@ Este repositorio contiene 30 utilidades independientes en Python básico. Cada a
 5. Trabaja desde tu Fork en una rama independiente y realiza tres commits reales.
 6. Abre un Pull Request que incluya `Closes #NUMERO`.
 
-Consulta el [Milestone](https://github.com/ninoskacotah/SIS2420-ACTIVIDAD-08/milestones) y el [tablero Kanban](https://github.com/users/ninoskacotah/projects).
+Consulta el [Milestone de la Actividad 8](https://github.com/ninoskacotah/SIS2420-ACTIVIDAD-08/milestone/1) y el [Tablero Kanban](https://github.com/users/ninoskacotah/projects/2).
+
+## Gestión del tablero
+
+Los 30 Issues comienzan en **Backlog**. La auxiliar administra manualmente los cambios a **Ready**, **In Progress** e **In Review** según avance el flujo académico, y mueve a **Done** únicamente las soluciones aprobadas, fusionadas y cerradas.
+
+La incorporación y los cambios de estado se gestionan manualmente para evitar asignaciones, cierres o transiciones incorrectas. No se marca un Issue como terminado por la sola creación de un Pull Request y no se cierran tareas por inactividad.
 
 ## Reglas generales
 
